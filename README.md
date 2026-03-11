@@ -5,5 +5,6 @@ Esse repositório será utilizado para compartilhar os códigos e atividades res
 
 ## Ministrantes
 <a href="https://github.com/Serbaja/Pre-PI_Serbaja_Turma2026/graphs/contributors">
-  <img src="https://contrib.rocks" />
+  <img src="https://contrib.rocks/image?repo=Serbaja/Pre-PI_Serbaja_Turma2026" />
 </a>
+
